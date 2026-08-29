@@ -87,7 +87,7 @@ frontend/
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/sqli-detection-tool.git
+git clone https://github.com/Kimutai43/sqli-detection-tool.git
 cd sqli-detection-tool
 ```
 
